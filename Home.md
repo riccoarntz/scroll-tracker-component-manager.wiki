@@ -55,13 +55,15 @@ different/custom interface.
 ``` 
 
 * `container` - the container that will be the scroll-area, default is the window.
-* `element` - PropertyName of the component that contains the HTMLElement of the component.
+### Methods
 * `enterView` - MethodName of the component which is triggered when the component is within the 
 viewport.
 * `leaveView` - MethodName of the component which is triggered when the component has left the viewport.
 * `beyondView` - MethodName of the component which is triggered everytime it is already scrolled passed a component, or
  when you would load a page while the scrollbar is already at the bottom or passed a component.
-* `inViewProgress` - Method name of the component which is triggered every time the scroll-position changes. This method will have the parameter `progress` which is a number between `0-1`.
+* `inViewProgress(progress:number)` - Method name of the component which is triggered every time the scroll-position changes. This method will have the parameter `progress` which is a number between `0-1`.
+### Properties
+* `element` - PropertyName of the component that contains the HTMLElement of the component.
 * `enterViewThreshold` - PropertyName of the component that contains a number between 0 - 1. Setting this number to 
 for example 0.5 will trigger the enterView method when the component is already visible for 50% within your 
 viewport.
