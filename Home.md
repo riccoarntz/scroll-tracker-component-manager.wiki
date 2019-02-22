@@ -76,5 +76,5 @@ being resized.
 
 #### Disposing scrollTrackerComponentManager
 ```typescript
-  scrollTrackerComponentManager.dipose();
+  scrollTrackerComponentManager.dispose();
 ```  
