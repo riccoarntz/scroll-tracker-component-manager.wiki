@@ -49,24 +49,31 @@ different/custom interface.
   });
 ``` 
 
-
+* `container` - the container that will be the scroll-area, default is the window.
 * `element` - PropertyName of the component that contains the HTMLElement of the component.
 * `enterView` - MethodName of the component which is triggered when the component is within the 
 viewport.
 * `leaveView` - MethodName of the component which is triggered when the component has left the viewport.
 * `beyondView` - MethodName of the component which is triggered everytime it is already scrolled passed a component, or
  when you would load a page while the scrollbar is already at the bottom or passed a component.
+* `inViewProgress` - Method name of the component which is triggered every time the scroll-position changes. This method will have the parameter `progress` which is a number between `0-1`.
 * `enterViewThreshold` - PropertyName of the component that contains a number between 0 - 1. Setting this number to 
 for example 0.5 will trigger the enterView method when the component is already visible for 50% within your 
 viewport.
+* `inViewProgressThreshold` - same as `enterViewThreshold` but then used as an offset from when your inViewProgress will start.
 * `hasEntered` - PropertyName of the component that should is by default set to false. Will be set to value if it has 
 passed the viewport once already.
+* `currentViewProgress` - PropertyName of the component where we will store the `progress` of its visibility.
+* `inViewProgressEnabled` - Enable/disable wether we provide each component with the `progress` when it's in the view.
 * `componentId` - PropertyName of the component that should contain a unique string for each added component.
 * `setDebugLabel` - Enable/Disable visible scroll-tracker-points for each component, this will allow to you see when the 
 transitionIn/Out is called.
 * `debugBorderColor` - Color of the scroll-tracker-points (top/bottom line).
 * `resizeDebounce` -  Number in milliseconds to update the scroll-tracker-points with a debounce if the window is 
 being resized.
+* `scrollThrottle` - Number in milliseconds used to throttle the scroll event.
+* `enableSmoothScroll` - Enable/Disable smooth-scroll, see documentation below.
+* `smoothScrollOptions` - See documentation below.
 
 ## Smoothscroll ( [EXAMPLE](https://idiotwu.github.io/smooth-scrollbar/) )
 In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) for all the possibilities.
