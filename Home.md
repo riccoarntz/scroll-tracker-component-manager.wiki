@@ -91,3 +91,36 @@ In case you want to enable smooth-scroll, read their [documentation](https://git
 ```typescript
   scrollTrackerComponentManager.dispose();
 ```  
+
+## Example component
+```typescript
+export default abstract class AbstractScrollComponent {
+  public componentId: string;
+  public enterViewThreshold: number = 0;
+  public inViewProgressThreshold: number = 0;
+  public currentViewProgress: number = 0;
+  static eventNamespaceCount: number = 10000000;
+  public eventNamespace: string = '';
+
+  constructor(private element: HTMLElement) {
+    this.eventNamespace = '.' + ++AbstractScrollComponent.eventNamespaceCount;
+    this.componentId = this.displayName + this.eventNamespace;
+  }
+
+  public inViewProgress(progress: number): void {
+  }
+
+  public enterView(): void {
+  }
+
+  public leaveView(): void {
+  }
+
+  public beyondView(): void {
+  }
+
+  public get displayName() {
+    return this.element.getAttribute(`data-component`);
+  }
+}
+```
