@@ -16,7 +16,7 @@ Methods/properties of the component that are triggered which can be overwritten 
 different/custom interface.
 ```typescript
   const scrollTrackerComponentManager = new ScrollTrackerComponentManager({
-          container: window,
+    container: window,
     element: 'element',
 
     enterView: 'enterView',
