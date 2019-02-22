@@ -16,22 +16,36 @@ Methods/properties of the component that are triggered which can be overwritten 
 different/custom interface.
 ```typescript
   const scrollTrackerComponentManager = new ScrollTrackerComponentManager({
-      element: 'myComponentElement',
-      methods: {
-        enterView: 'myEnterViewMethod',
-        leaveView: 'myLeaveViewMethod',
-        beyondView: 'myBeyondViewMethod',
-      },
-      vars: {
-        enterViewThreshold: 'enterViewThreshold',
-        componentId: 'myComponentId',
-        hasEntered: 'myHasEntered'
-      },
-      config: {
-        setDebugLabel: true,
-        debugBorderColor: 'red',
-        resizeDebounce: 100,
-      },
+          container: window,
+    element: 'element',
+
+    enterView: 'enterView',
+    leaveView: 'leaveView',
+    beyondView: 'beyondView',
+    inViewProgress: 'inViewProgress',
+
+    inViewProgressThreshold: 'inViewProgressThreshold',
+    enterViewThreshold: 'enterViewThreshold',
+    componentId: 'componentId',
+    hasEntered: 'hasEntered',
+    currentViewProgress: 'currentViewProgress',
+
+    inViewProgressEnabled: false,
+    setDebugLabel: true,
+    debugBorderColor: 'red',
+    scrollThrottle: 100,
+    resizeDebounce: 100,
+
+    enableSmoothScroll: false,
+    smoothScrollOptions: {
+      damping: 0.1,
+      thumbMinSize: 20,
+      renderByPixels: true,
+      alwaysShowTracks: false,
+      continuousScrolling: true,
+      wheelEventTarget: null,
+      plugins: {},
+    },
   });
 ``` 
 
