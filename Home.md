@@ -98,6 +98,7 @@ export default abstract class AbstractScrollComponent {
   public enterViewThreshold: number = 0;
   public inViewProgressThreshold: number = 0;
   public currentViewProgress: number = 0;
+  public hasEntered: boolean = false;
   static eventNamespaceCount: number = 10000000;
   public eventNamespace: string = '';
 
