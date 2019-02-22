@@ -1,11 +1,12 @@
 
-## Description
+# Description
 The ScrollTrackerComponentManager is a `Class` that tracks whether a component is within your viewport based on your scroll position. It will/can handle the following for you:
 
 * Trigger methods such as `enterView` or `leaveView`, once you component enters/leaves your viewport.
 * Update your component with a progress value between `0` and `1`. This is the progress of you components visibility.
 * Enable [smooth-scroll](https://idiotwu.github.io/smooth-scrollbar/) if needed.
 
+# Usage
  
 ## Constructing and adding components.
 ```typescript
@@ -79,9 +80,6 @@ being resized.
 * `enableSmoothScroll` - Enable/Disable smooth-scroll, see documentation below. By default this is set to `false`
 * `smoothScrollOptions` - See documentation below.
 
-## Smoothscroll ( [EXAMPLE](https://idiotwu.github.io/smooth-scrollbar/) )
-In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) for all the possibilities.
-
 ## Removing components from the scrollTrackerComponentManager
 ```typescript
   scrollTrackerComponentManager.removeComponentsFromScrollTracker(components);
@@ -91,7 +89,6 @@ In case you want to enable smooth-scroll, read their [documentation](https://git
 ```typescript
   scrollTrackerComponentManager.dispose();
 ```  
-
 ## Example scroll component that can be added.
 ```typescript
 export default abstract class AbstractScrollComponent {
@@ -128,3 +125,7 @@ export default abstract class AbstractScrollComponent {
   }
 }
 ```
+
+# Smoothscroll ( [EXAMPLE](https://idiotwu.github.io/smooth-scrollbar/) )
+In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) for all the possibilities.
+
