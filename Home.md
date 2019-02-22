@@ -2,9 +2,9 @@
 ## Description
 The ScrollTrackerComponentManager is a class that tracks whether a component is within your viewport based on your scroll position. It will/can handle the following for you:
 
-* trigger methods such as `enterView` or `leaveView`, once you component enters/leaves your viewport.
-* update your component with a progress value between `0` and `1`. This is the progress of you components visibility.
-* enable [smooth-scroll](https://idiotwu.github.io/smooth-scrollbar/) if needed.
+* Trigger methods such as `enterView` or `leaveView`, once you component enters/leaves your viewport.
+* Update your component with a progress value between `0` and `1`. This is the progress of you components visibility.
+* Enable [smooth-scroll](https://idiotwu.github.io/smooth-scrollbar/) if needed.
 
  
 ## Constructing and adding components.
