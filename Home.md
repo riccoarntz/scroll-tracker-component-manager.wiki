@@ -55,6 +55,7 @@ different/custom interface.
 ``` 
 
 ### Methods
+#### component methods
 * `enterView` - MethodName of the component which is triggered when the component is within the 
 viewport.
 * `leaveView` - MethodName of the component which is triggered when the component has left the viewport.
