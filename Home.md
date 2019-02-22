@@ -64,7 +64,7 @@ viewport.
 * `hasEntered` - PropertyName of the component that should is by default set to false. Will be set to value if it has 
 passed the viewport once already.
 * `currentViewProgress` - PropertyName of the component where we will store the `progress` of its visibility.
-* `inViewProgressEnabled` - Enable/disable wether we provide each component with the `progress` when it's in the view.
+* `inViewProgressEnabled` - When this is set to `true` we will call the method `inViewProgress(progress)`. By default this is set to `false`.
 * `componentId` - PropertyName of the component that should contain a unique string for each added component.
 * `setDebugLabel` - Enable/Disable visible scroll-tracker-points for each component, this will allow to you see when the 
 transitionIn/Out is called.
@@ -72,7 +72,7 @@ transitionIn/Out is called.
 * `resizeDebounce` -  Number in milliseconds to update the scroll-tracker-points with a debounce if the window is 
 being resized.
 * `scrollThrottle` - Number in milliseconds used to throttle the scroll event.
-* `enableSmoothScroll` - Enable/Disable smooth-scroll, see documentation below.
+* `enableSmoothScroll` - Enable/Disable smooth-scroll, see documentation below. By default this is set to `false`
 * `smoothScrollOptions` - See documentation below.
 
 ## Smoothscroll ( [EXAMPLE](https://idiotwu.github.io/smooth-scrollbar/) )
