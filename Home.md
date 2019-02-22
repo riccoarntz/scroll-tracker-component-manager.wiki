@@ -68,8 +68,8 @@ transitionIn/Out is called.
 * `resizeDebounce` -  Number in milliseconds to update the scroll-tracker-points with a debounce if the window is 
 being resized.
 
-## Smoothscroll ( [URL GITHUB](https://idiotwu.github.io/smooth-scrollbar/) )
-In case you want to enable smooth-scroll, read their documentation for all the possibilities.
+## Smoothscroll ( [GITHUB](https://idiotwu.github.io/smooth-scrollbar/) )
+In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) for all the possibilities.
 
 ## Removing components from the scrollTrackerComponentManager
 ```typescript
