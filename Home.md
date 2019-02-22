@@ -85,7 +85,7 @@ transitionIn/Out is called.
 being resized.
 * `scrollThrottle` - Number in milliseconds used to throttle the scroll event. When `enableSmoothScroll` is set to `true`, this will be ignored.
 * `enableSmoothScroll` - Enable/Disable smooth-scroll, see [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below. By default this is set to `false`
-* `smoothScrollOptions` - See [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below.
+* `smoothScrollOptions` - See [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below. This is only applied when `enableSmoothScroll` is set to `true`.
 
 ## Removing components from the scrollTrackerComponentManager
 ```typescript
