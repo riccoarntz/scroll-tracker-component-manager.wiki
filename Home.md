@@ -3,7 +3,7 @@
 The ScrollTrackerComponentManager is a class that tracks whether a component is within your viewport based on your scroll position. Once a component is in/out your viewport it will trigger methods on the component such as 
 `enterView` or `leaveView`.
  
-#### Constructing and adding components.
+## Constructing and adding components.
 ```typescript
   const components = [new DummyFoo(), new DummyFoo2()];
   const scrollTrackerComponentManager = new ScrollTrackerComponentManager();
@@ -11,7 +11,7 @@ The ScrollTrackerComponentManager is a class that tracks whether a component is 
   scrollTrackerComponentManager.addComponentsToScrollTracker(components);
 ```
 
-#### Configuration - IScrollTrackerComponentManagerOptions. 
+## Configuration - IScrollTrackerComponentManagerOptions. 
 Methods/properties of the component that are triggered which can be overwritten to add components with a 
 different/custom interface.
 ```typescript
@@ -68,13 +68,15 @@ transitionIn/Out is called.
 * `resizeDebounce` -  Number in milliseconds to update the scroll-tracker-points with a debounce if the window is 
 being resized.
 
+## Smoothscroll ( [URL GITHUB](https://idiotwu.github.io/smooth-scrollbar/) )
+In case you want to enable smooth-scroll, read their documentation for all the possibilities.
 
-#### Removing components from the scrollTrackerComponentManager
+## Removing components from the scrollTrackerComponentManager
 ```typescript
   scrollTrackerComponentManager.removeComponentsFromScrollTracker(components);
 ```
 
-#### Disposing scrollTrackerComponentManager
+## Disposing scrollTrackerComponentManager
 ```typescript
   scrollTrackerComponentManager.dispose();
 ```  
