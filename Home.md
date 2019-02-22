@@ -92,7 +92,7 @@ In case you want to enable smooth-scroll, read their [documentation](https://git
   scrollTrackerComponentManager.dispose();
 ```  
 
-## Example component
+## Example scroll component that can be added.
 ```typescript
 export default abstract class AbstractScrollComponent {
   public componentId: string;
@@ -108,15 +108,19 @@ export default abstract class AbstractScrollComponent {
   }
 
   public inViewProgress(progress: number): void {
+    console.log('inViewProgress', progress, this.componentId);
   }
 
   public enterView(): void {
+    console.log('enterview', this.componentId);
   }
 
   public leaveView(): void {
+    console.log('leaveView', this.componentId);
   }
 
   public beyondView(): void {
+    console.log('beyondView', this.componentId);
   }
 
   public get displayName() {
