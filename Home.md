@@ -40,7 +40,7 @@ different/custom interface.
     debugBorderColor: 'red',
     scrollThrottle: 100,
     resizeDebounce: 100,
-    // When this is enabled you should set the container(body) to a fixed height(100%) and overflow:hidden.
+    // When this is enabled you should set the container(body) to a fixed height(100%).
     enableSmoothScroll: false,
     smoothScrollOptions: {
       damping: 0.1,
