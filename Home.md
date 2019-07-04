@@ -42,7 +42,6 @@ different/custom interface.
     resizeDebounce: 100,
     // When this is enabled you should set the container(body) to a fixed height(100%) and overflow:hidden.
     enableSmoothScroll: false,
-    enableSmoothScroll: false,
     smoothScrollOptions: {
       damping: 0.1,
       thumbMinSize: 20,
