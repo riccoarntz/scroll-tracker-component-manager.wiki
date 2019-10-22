@@ -21,6 +21,7 @@ Methods/properties of the component that are triggered which can be overwritten 
 different/custom interface.
 ```typescript
   const scrollTrackerComponentManager = new ScrollTrackerComponentManager({
+    // When this is set to a container other than the window, you need to set the html/body tag to a fixed height(100%) and overflow: hidden. And set the container to a fixed height(100%) and overflow: auto.
     container: window,
     element: 'element',
 
