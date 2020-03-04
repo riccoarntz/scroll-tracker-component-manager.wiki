@@ -145,6 +145,5 @@ Our library contains the following plugins, but you can create custom plugins at
 * LockScrollPlugin
 
 ## Documentation
-In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) for all the possibilities.
+In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) and watch their [demo](https://idiotwu.github.io/smooth-scrollbar/) for all the possibilities.
 
-## [demo](https://idiotwu.github.io/smooth-scrollbar/)
