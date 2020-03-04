@@ -85,7 +85,7 @@ transitionIn/Out is called.
 * `debugBorderColor` - Color of the scroll-tracker-points (top/bottom line).
 * `resizeDebounce` -  Number in milliseconds to update the scroll-tracker-points with a debounce if the window is 
 being resized.
-* `axis` - You can pass Axis.Y or Axis.X in case you want to have horizontal scrolling.
+* `axis` - You can pass Axis.Y or Axis.X in case you want to have horizontal scrolling -- Only applies when enableSmoothScroll is set to true
 * `scrollThrottle` - Number in milliseconds used to throttle the scroll event. When `enableSmoothScroll` is set to `true`, this will be ignored.
 * `enableSmoothScroll` - Enable/Disable smooth-scroll, see [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below. By default this is set to `false`
 * `smoothScrollOptions` - See [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below. This is only applied when `enableSmoothScroll` is set to `true`.
