@@ -138,5 +138,12 @@ export default abstract class AbstractScrollComponent {
 ```
 
 # Smoothscroll ( [EXAMPLE](https://idiotwu.github.io/smooth-scrollbar/) )
+
+## Smoothscroll Plugins
+Our library contains the following plugins, but you can create custom plugins at any time.
+* HorizontalScrollPlugin
+* LockScrollPlugin
+
+## documentation
 In case you want to enable smooth-scroll, read their [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) for all the possibilities.
 
