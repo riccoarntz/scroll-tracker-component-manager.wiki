@@ -41,6 +41,7 @@ different/custom interface.
     debugBorderColor: 'red',
     scrollThrottle: 100,
     resizeDebounce: 100,
+    axis: Axis.Y,
     // When this is enabled you should set the container(body) to a fixed height(100%).
     enableSmoothScroll: false,
     smoothScrollOptions: {
@@ -84,6 +85,7 @@ transitionIn/Out is called.
 * `debugBorderColor` - Color of the scroll-tracker-points (top/bottom line).
 * `resizeDebounce` -  Number in milliseconds to update the scroll-tracker-points with a debounce if the window is 
 being resized.
+* `axis` - You can pass Axis.Y or Axis.X in case you want to have horizontal scrolling.
 * `scrollThrottle` - Number in milliseconds used to throttle the scroll event. When `enableSmoothScroll` is set to `true`, this will be ignored.
 * `enableSmoothScroll` - Enable/Disable smooth-scroll, see [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below. By default this is set to `false`
 * `smoothScrollOptions` - See [documentation](https://github.com/idiotWu/smooth-scrollbar/blob/HEAD/docs) below. This is only applied when `enableSmoothScroll` is set to `true`.
