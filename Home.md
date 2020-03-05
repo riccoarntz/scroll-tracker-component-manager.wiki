@@ -35,6 +35,7 @@ different/custom interface.
     componentId: 'componentId',
     hasEntered: 'hasEntered',
     currentViewProgress: 'currentViewProgress',
+    scrollDirection: 'scrollDirection',
 
     inViewProgressEnabled: false,
     setDebugLabel: true,
@@ -76,6 +77,7 @@ viewport.
 passed the viewport once already.
 * `currentViewProgress` - PropertyName of the component where we will store the `progress` of its visibility.
 * `componentId` - PropertyName of the component that should contain a unique string for each added component.
+* `scrollDirection` - PropertyName of the component where we will store the scrollDirection. Direction.FORWARD=0, Direction.BACK=1
 
 #### global props
 * `container` - the container that will be the scroll-area, default is the window.
@@ -109,6 +111,7 @@ export default abstract class AbstractScrollComponent {
   public hasEntered: boolean = false;
   static eventNamespaceCount: number = 10000000;
   public eventNamespace: string = '';
+  public scrollDirection: Direction = Direction.FORWARD;
 
   constructor(private element: HTMLElement) {
     this.eventNamespace = '.' + ++AbstractScrollComponent.eventNamespaceCount;
